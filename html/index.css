@@ -1,0 +1,131 @@
+        * {
+            background-color: rgb(255, 153, 117);
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            font: size 25px;
+            padding: 15px;
+            background-image: url('nature.jpeg');
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-attachment: fixed;
+            backdrop-filter: blur(100px);
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        div {
+            background-color: rgb(197, 252, 114);
+            font-size: 15px;
+            padding: 20px;
+            border-radius: 20px;
+        }
+
+        div:hover {
+            background-color: grey;
+            color: white;
+        }
+
+        #About {
+            background-color: rgb(163, 190, 241);
+            text-align: center;
+            color: black;
+            border: 5px;
+            border-radius: 20px;
+            box-shadow: 2px 2px 10px rgb(124, 124, 125);
+        }
+
+        #Contact {
+            background-color: rgb(163, 190, 241);
+            text-align: center;
+            color: black;
+            border: 5px;
+            border-radius: 20px;
+            box-shadow: 2px 2px 10px rgb(124, 124, 125);
+        }
+
+        #Help {
+            background-color: rgb(163, 190, 241);
+            text-align: center;
+            color: black;
+            border: 5px;
+            border-radius: 20px;
+            box-shadow: 2px 2px 10px rgb(124, 124, 125);
+        }
+
+        h2 {
+            text-shadow: 0px 0px 6px rgb(240, 240, 245);
+            color: aqua;
+            font-size: 50px;
+            border-radius: 20px;
+            box-shadow: 2px 2px 10px rgb(124, 124, 125);
+        }
+
+        #select {
+            background-color: rgb(197, 252, 114);
+            font-size: 15px;
+            border-radius: 20px;
+            box-shadow: 2px 2px 10px rgb(124, 124, 125);
+        }
+
+        p {
+            background-image: url('nature.jpeg');
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-attachment: fixed;
+            backdrop-filter: blur(6px);
+        }
+
+        #para {
+            font-size: 50px;
+            text-align: center;
+            background-color: rgb(242, 206, 206, 0.2);
+            padding: 20px;
+            box-shadow: 2px 2px 10px rgb(124, 124, 125);
+            text-shadow: 0px 0px 6px rgb(240, 240, 245);
+        }
+
+        #figure {
+            border-radius: 20px;
+            box-shadow: 2px 2px 10px rgb(124, 124, 125);
+        }
+
+        .effect {
+            font-family: monospace;
+            background-color: lightcoral;
+            color: black;
+            font-size: 50px;
+            text-shadow: 5px 2px 0px whitesmoke,
+                7px 5px 0px whitesmoke,
+                11px 7px 0px whitesmoke,
+                14px 10px 0px whitesmoke;
+        }
+
+        abbr {
+            font-size: 25px;
+            text-decoration: none;
+        }
+
+        .main-section {
+            display: grid;
+            grid-template-columns: 2fr 2fr;
+            gap: 10px;
+        }
+
+        #Absolute {
+            background-color: rgb(163, 190, 241);
+            text-align: center;
+            color: black;
+            border: 5px;
+            border-radius: 20px;
+            box-shadow: 2px 2px 10px rgb(124, 124, 125);
+        }
+
+        #Relative {
+            background-color: rgb(163, 190, 241);
+            text-align: center;
+            color: black;
+            border: 5px;
+            border-radius: 20px;
+            box-shadow: 2px 2px 10px rgb(124, 124, 125);
+        }

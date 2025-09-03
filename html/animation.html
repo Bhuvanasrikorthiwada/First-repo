@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container {
+            background: linear-gradient(45deg, rgb(40, 40, 174), rgb(50, 179, 50), rgb(207, 31, 207), whitesmoke);
+            background-size: 400% 400%;
+            border-radius: 30px;
+            padding: 30px;
+            color: black;
+            font-size: 30px;
+            animation: wave 5s ease infinite, morph 5s ease-in-out infinite;
+        }
+
+        @keyframes wave {
+            0% {
+                background-position: 0% 50%;
+            }
+
+            50% {
+                background-position: 100% 50%;
+            }
+
+            100% {
+                background-position: 0% 50%;
+            }
+        }
+
+        @keyframes morph {
+            0% {
+                border-radius: 0% 50%;
+            }
+
+            50% {
+                border-radius: 50% 100%;
+            }
+
+            100% {
+                border-radius: 0% 50%;
+            }
+        }
+
+        .image {
+            background: linear-gradient(45deg, rgb(40, 40, 174), rgb(50, 179, 50), rgb(207, 31, 207), whitesmoke);
+            background-size: 400% 400%;
+            border-radius: 30px;
+            padding: 30px;
+            color: black;
+            font-size: 30px;
+            animation: wave-i 5s ease infinite, morph-p 5s ease-in-out infinite;
+        }
+
+        @keyframe wave-i {
+            0% {
+                background-position: 0% 50%;
+            }
+
+            50% {
+                background-position: 100% 50%;
+            }
+
+            100% {
+                background-position: 0% 50%;
+            }
+        }
+
+        @keyframes morph-p {
+            0% {
+                border-radius: 0% 50%;
+            }
+
+            50% {
+                border-radius: 50% 100%;
+            }
+
+            100% {
+                border-radius: 0% 50%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <p>para 1</p>
+        <p>para 2</p>
+        <p>para 3</p>
+        <p>para 4</p>
+        <p>para 5</p>
+        <p>para 6</p>
+        <p>para 7</p>
+        <p>para 8</p>
+        <p>para 9</p>
+    </div>
+    <br><br>
+    <div class="image">
+        <img src="nature.jpeg" width="200">
+    </div>
+</body>
+
+</html>
